@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Muzeko.sens</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: black;
+      color: #00ff88;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    button {
+      background-color: #00ff88;
+      color: black;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    .resultado {
+      margin-top: 30px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
 
+  <h1>Muzeko.sens 🎯</h1>
+  <p>Generador de sensibilidad para Free Fire</p>
+
+  <button onclick="generarSensi()">Generar Sensibilidad</button>
+
+  <div class="resultado" id="resultado"></div>
+
+  <script>
+    function generarSensi() {
+      let general = Math.floor(Math.random() * 10) + 90;
+      let puntoRojo = Math.floor(Math.random() * 10) + 85;
+      let mira2x = Math.floor(Math.random() * 10) + 80;
+      let mira4x = Math.floor(Math.random() * 10) + 75;
+      let awm = Math.floor(Math.random() * 10) + 50;
+      let libre = Math.floor(Math.random() * 10) + 70;
+
+      document.getElementById("resultado").innerHTML =
+        "General: " + general + "<br>" +
+        "Punto Rojo: " + puntoRojo + "<br>" +
+        "Mira 2x: " + mira2x + "<br>" +
+        "Mira 4x: " + mira4x + "<br>" +
+        "AWM: " + awm + "<br>" +
+        "Vista Libre: " + libre;
+    }
+  </script>
+
+</body>
+</html>
